@@ -1,0 +1,14 @@
+package jeu;
+
+public class Sorcier extends Personnage {
+    private int intelligence;
+
+    public Sorcier(int pointsDeVie, int niveau, String nom, Arme arme, int intelligence) {
+        super(pointsDeVie, niveau, nom, arme);
+        this.intelligence = intelligence;
+    }
+
+    public int getIntelligence() {
+        return intelligence;
+    }
+}
