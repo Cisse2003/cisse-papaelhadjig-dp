@@ -1,6 +1,6 @@
 package jeu;
 
-public abstract class Personnage {
+public abstract class Personnage extends ComposantEquipe{
     protected int pointsDeVie;
     protected int niveau;
     protected String nom;
@@ -45,5 +45,6 @@ public abstract class Personnage {
         this.arme = arme;
     }
 
+    @Override
     public abstract void accepterVisiteur(VisiteurPersonnage visiteur);
 }
