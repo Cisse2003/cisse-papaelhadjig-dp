@@ -11,4 +11,9 @@ public class Sorcier extends Personnage {
     public int getIntelligence() {
         return intelligence;
     }
+
+    @Override
+    public void accepterVisiteur(VisiteurPersonnage visiteur) {
+        visiteur.visiterSorcier(this);
+    }
 }

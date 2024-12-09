@@ -11,5 +11,10 @@ public class Guerisseur extends Personnage {
     public int getSagesse() {
         return sagesse;
     }
+
+    @Override
+    public void accepterVisiteur(VisiteurPersonnage visiteur) {
+        visiteur.visiterGuerisseur(this);
+    }
 }
 

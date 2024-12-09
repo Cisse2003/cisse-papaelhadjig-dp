@@ -34,7 +34,7 @@ public abstract class Personnage {
     }
 
     public void setNiveau(int niveau) {
-        this.niveau = niveau;
+        this.niveau += niveau;
     }
 
     public void setNom(String nom) {
@@ -44,4 +44,6 @@ public abstract class Personnage {
     public void setArme(Arme arme) {
         this.arme = arme;
     }
+
+    public abstract void accepterVisiteur(VisiteurPersonnage visiteur);
 }

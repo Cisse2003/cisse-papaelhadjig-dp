@@ -27,4 +27,9 @@ public class Roi extends Personnage {
     public void setRoyaume(String royaume) {
         this.royaume = royaume;
     }
+
+    @Override
+    public void accepterVisiteur(VisiteurPersonnage visiteur) {
+        visiteur.visiterRoi(this);
+    }
 }

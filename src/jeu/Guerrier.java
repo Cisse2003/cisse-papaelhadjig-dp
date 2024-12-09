@@ -11,4 +11,9 @@ public class Guerrier extends Personnage {
     public int getForce() {
         return force;
     }
+
+    @Override
+    public void accepterVisiteur(VisiteurPersonnage visiteur) {
+        visiteur.visiterGuerrier(this);
+    }
 }
