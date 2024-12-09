@@ -5,13 +5,14 @@ public abstract class Personnage extends ComposantEquipe{
     protected int niveau;
     protected String nom;
     protected Arme arme;
+    protected StrategieCombat strategieCombat;
 
     public Personnage(int pointsDeVie, int niveau, String nom, Arme arme) {
         this.pointsDeVie = pointsDeVie;
         this.niveau = niveau;
         this.nom = nom;
         this.arme = arme;
-
+        this.strategieCombat = new StrategieNeutre();
     }
 
     //Getters
@@ -45,6 +46,19 @@ public abstract class Personnage extends ComposantEquipe{
         this.arme = arme;
     }
 
+    public void setComportementCombat(StrategieCombat strategieCombat) {
+        this.strategieCombat = strategieCombat;
+    }
+
+    public int attaquer() {
+        return strategieCombat.attaquer(getForce());
+    }
+
+    public void subirAttaque(int degats) {
+        pointsDeVie -= strategieCombat.subirDegats(degats);
+    }
+
+    public abstract int getForce();
     @Override
     public abstract void accepterVisiteur(VisiteurPersonnage visiteur);
 }

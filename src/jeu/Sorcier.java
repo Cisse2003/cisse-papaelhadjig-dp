@@ -13,6 +13,11 @@ public class Sorcier extends Personnage {
     }
 
     @Override
+    public int getForce() {
+        return 0;
+    }
+
+    @Override
     public void accepterVisiteur(VisiteurPersonnage visiteur) {
         visiteur.visiterSorcier(this);
     }
