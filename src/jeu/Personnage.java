@@ -1,5 +1,7 @@
 package jeu;
 
+import jeu.etat.EtatActif;
+import jeu.etat.EtatPersonnage;
 import jeu.strategie.StrategieCombat;
 import jeu.strategie.StrategieNeutre;
 
@@ -9,6 +11,7 @@ public abstract class Personnage extends ComposantEquipe{
     protected String nom;
     protected Arme arme;
     protected StrategieCombat strategieCombat;
+    protected EtatPersonnage etat;
 
     public Personnage(int pointsDeVie, int niveau, String nom, Arme arme) {
         this.pointsDeVie = pointsDeVie;
@@ -16,6 +19,7 @@ public abstract class Personnage extends ComposantEquipe{
         this.nom = nom;
         this.arme = arme;
         this.strategieCombat = new StrategieNeutre();
+        this.etat = new EtatActif();
     }
 
     //Getters
@@ -52,6 +56,12 @@ public abstract class Personnage extends ComposantEquipe{
     public void setComportementCombat(StrategieCombat strategieCombat) {
         this.strategieCombat = strategieCombat;
     }
+
+    public void setEtat(EtatPersonnage etat) {this.etat = etat;}
+
+    public void executerAttaque() {etat.executerAttaque(this);}
+
+    public void seReposer() {etat.seReposer(this);}
 
     public int attaquer() {
         return strategieCombat.attaquer(getForce());
