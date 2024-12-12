@@ -1,4 +1,4 @@
-package jeu;
+package jeu.strategie;
 
 public interface StrategieCombat {
     int attaquer(int force);

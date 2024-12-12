@@ -1,4 +1,4 @@
-package tests;
+package jeu.tests;
 
 import jeu.*;
 import org.junit.jupiter.api.Test;

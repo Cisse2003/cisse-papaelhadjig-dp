@@ -1,6 +1,9 @@
 package jeu.tests;
 
 import jeu.*;
+import jeu.strategie.StrategieAgressif;
+import jeu.strategie.StrategieDefensif;
+import jeu.strategie.StrategieNeutre;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

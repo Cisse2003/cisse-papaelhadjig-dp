@@ -1,4 +1,4 @@
-package jeu;
+package jeu.strategie;
 
 public class StrategieNeutre implements StrategieCombat {
     @Override

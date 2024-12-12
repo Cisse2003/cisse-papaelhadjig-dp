@@ -1,5 +1,8 @@
 package jeu;
 
+import jeu.strategie.StrategieCombat;
+import jeu.strategie.StrategieNeutre;
+
 public abstract class Personnage extends ComposantEquipe{
     protected int pointsDeVie;
     protected int niveau;
