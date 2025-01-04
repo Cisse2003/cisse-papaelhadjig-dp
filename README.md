@@ -1,5 +1,4 @@
-Pour tester le programme à partir de l'archive générée, il est nécessaire d'ajouter la ligne suivante dans la classe Main.java : 
-# import jeu.*;
+# Pour tester le programme à partir de l'archive générée, il est nécessaire d'ajouter la ligne suivante dans la classe Main.java :  import jeu.*;
 
 
 # Cisse-Papaelhadjig-DP
