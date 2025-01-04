@@ -1,4 +1,4 @@
-package jeu.arme;
+package jeu;
 
 public class Epee extends Arme{
     private int longueur;

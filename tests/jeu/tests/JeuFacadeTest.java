@@ -1,10 +1,10 @@
 package jeu.tests;
 
 import jeu.*;
-import jeu.arme.Epee;
-import jeu.personnage.Guerrier;
-import jeu.personnage.Roi;
-import jeu.personnage.Sorcier;
+import jeu.Epee;
+import jeu.Guerrier;
+import jeu.Roi;
+import jeu.Sorcier;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

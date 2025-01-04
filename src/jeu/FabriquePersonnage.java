@@ -1,11 +1,5 @@
 package jeu;
 
-import jeu.arme.Arme;
-import jeu.personnage.Guerisseur;
-import jeu.personnage.Guerrier;
-import jeu.personnage.Roi;
-import jeu.personnage.Sorcier;
-
 public class FabriquePersonnage {
     public static Guerrier creerGuerrier(String nom, Arme arme, int force) {
         return new Guerrier(100, 1, nom, arme, force);

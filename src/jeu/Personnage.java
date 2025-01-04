@@ -1,10 +1,5 @@
-package jeu.personnage;
+package jeu;
 
-import jeu.arme.Arme;
-import jeu.ComposantEquipe;
-import jeu.VisiteurPersonnage;
-import jeu.etat.EtatActif;
-import jeu.etat.EtatPersonnage;
 import jeu.strategie.StrategieCombat;
 import jeu.strategie.StrategieNeutre;
 

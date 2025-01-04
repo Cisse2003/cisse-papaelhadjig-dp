@@ -1,4 +1,4 @@
-package jeu.arme;
+package jeu;
 
 public class BaguetteMagique extends Arme{
     private int soin;

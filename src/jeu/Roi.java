@@ -1,7 +1,4 @@
-package jeu.personnage;
-
-import jeu.arme.Arme;
-import jeu.VisiteurPersonnage;
+package jeu;
 
 public class Roi extends Personnage {
     private int force;

@@ -1,10 +1,5 @@
 package jeu;
 
-import jeu.personnage.Guerisseur;
-import jeu.personnage.Guerrier;
-import jeu.personnage.Roi;
-import jeu.personnage.Sorcier;
-
 public class DegatVisiteur implements VisiteurPersonnage{
     private int bonusDegat;
 

@@ -1,7 +1,5 @@
 package jeu;
 
-import jeu.personnage.Personnage;
-
 public class JeuFacade {
     private Equipe equipe;
 

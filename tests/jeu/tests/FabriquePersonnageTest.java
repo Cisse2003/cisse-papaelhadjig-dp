@@ -1,9 +1,9 @@
 package jeu.tests;
 
-import jeu.arme.Epee;
+import jeu.Epee;
 import jeu.FabriquePersonnage;
-import jeu.personnage.Guerrier;
-import jeu.personnage.Roi;
+import jeu.Guerrier;
+import jeu.Roi;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

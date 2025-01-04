@@ -1,7 +1,7 @@
 package jeu.tests;
 
-import jeu.arme.Epee;
-import jeu.personnage.Guerrier;
+import jeu.Epee;
+import jeu.Guerrier;
 import jeu.strategie.StrategieAgressif;
 import jeu.strategie.StrategieDefensif;
 import jeu.strategie.StrategieNeutre;

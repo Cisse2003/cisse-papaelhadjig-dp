@@ -1,7 +1,9 @@
 package jeu.etat;
 
-import jeu.arme.Epee;
-import jeu.personnage.Guerrier;
+import jeu.Epee;
+import jeu.EtatBlesse;
+import jeu.EtatEndormi;
+import jeu.Guerrier;
 import org.junit.jupiter.api.Test;
 
 class EtatPersonnageTest {

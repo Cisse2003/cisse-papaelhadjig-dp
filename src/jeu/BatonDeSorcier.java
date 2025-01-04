@@ -1,4 +1,4 @@
-package jeu.arme;
+package jeu;
 
 public class BatonDeSorcier extends Arme{
     private String pouvoir;

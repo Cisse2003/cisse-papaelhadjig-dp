@@ -1,7 +1,5 @@
 package jeu;
 
-import jeu.personnage.Personnage;
-
 public class AjouterMembreCommande implements Commande {
     private Equipe equipe;
     private Personnage personnage;

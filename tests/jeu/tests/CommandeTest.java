@@ -1,8 +1,8 @@
 package jeu.tests;
 
 import jeu.*;
-import jeu.arme.Epee;
-import jeu.personnage.Guerrier;
+import jeu.Epee;
+import jeu.Guerrier;
 import org.junit.jupiter.api.Test;
 
 class CommandeTest {
