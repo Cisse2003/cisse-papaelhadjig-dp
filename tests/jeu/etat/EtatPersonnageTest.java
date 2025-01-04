@@ -1,10 +1,8 @@
 package jeu.etat;
 
-import jeu.Epee;
-import jeu.Guerrier;
+import jeu.arme.Epee;
+import jeu.personnage.Guerrier;
 import org.junit.jupiter.api.Test;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 class EtatPersonnageTest {
 

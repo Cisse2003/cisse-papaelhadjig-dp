@@ -1,6 +1,6 @@
 package jeu.etat;
 
-import jeu.Personnage;
+import jeu.personnage.Personnage;
 
 public class EtatActif implements EtatPersonnage {
     @Override

@@ -1,11 +1,14 @@
-package jeu;
+package jeu.personnage;
 
+import jeu.arme.Arme;
+import jeu.ComposantEquipe;
+import jeu.VisiteurPersonnage;
 import jeu.etat.EtatActif;
 import jeu.etat.EtatPersonnage;
 import jeu.strategie.StrategieCombat;
 import jeu.strategie.StrategieNeutre;
 
-public abstract class Personnage extends ComposantEquipe{
+public abstract class Personnage extends ComposantEquipe {
     protected int pointsDeVie;
     protected int niveau;
     protected String nom;
@@ -68,7 +71,7 @@ public abstract class Personnage extends ComposantEquipe{
     }
 
     public void subirAttaque(int degats) {
-        pointsDeVie -= strategieCombat.subirDegats(degats);
+        this.pointsDeVie -= strategieCombat.subirDegats(degats);
     }
 
     public abstract int getForce();

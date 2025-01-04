@@ -1,9 +1,9 @@
 package jeu.tests;
 
 import jeu.*;
+import jeu.arme.Epee;
+import jeu.personnage.Guerrier;
 import org.junit.jupiter.api.Test;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 class CommandeTest {
     @Test

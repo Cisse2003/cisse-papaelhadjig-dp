@@ -1,4 +1,7 @@
-package jeu;
+package jeu.personnage;
+
+import jeu.arme.Arme;
+import jeu.VisiteurPersonnage;
 
 public class Sorcier extends Personnage {
     private int intelligence;

@@ -1,6 +1,6 @@
 package jeu.etat;
 
-import jeu.Personnage;
+import jeu.personnage.Personnage;
 
 public class EtatEndormi implements EtatPersonnage {
     @Override

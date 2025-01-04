@@ -1,6 +1,6 @@
 package jeu.etat;
 
-import jeu.Personnage;
+import jeu.personnage.Personnage;
 
 public interface EtatPersonnage {
     void executerAttaque(Personnage personnage);
